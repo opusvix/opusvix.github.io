@@ -101,14 +101,14 @@
     titulo: Pesquisa de Preços
     alt: Painel do app Pesquisa de Preços com indicadores e ranking de lojas
     problema: o preço de remédios de uso contínuo varia muito entre farmácias e a planilha de pesquisa ficava desatualizada, com caixas de tamanhos diferentes difíceis de comparar.
-    solucao: app instalável (PWA) com login e banco na nuvem que compara o preço por comprimido, agrupa marca e genérico, importa listas de preços com conferência e mostra um painel com quem vence mais e a evolução no tempo.
+    solucao: app instalável (PWA) formatado do seu jeito, em que cada coleção tem um tipo de produto (remédios, construção, pet, casa ou personalizado) e o app inteiro adapta textos, campos e unidades. Compara o preço por unidade, agrupa equivalentes, importa listas com conferência e mostra um painel com quem vence mais e a evolução no tempo.
     resultado: na pesquisa real com 5 lojas, escolher a loja certa economizou de 31% a 69% por comprimido, conforme o remédio, e 100% dos preços ativos estavam atualizados em 30 dias.
     nota: A demonstração usa produtos, lojas e preços fictícios.
   en:
     titulo: Price Research
     alt: Price Research app dashboard with metrics and a store ranking
     problema: prices of long-term medicines vary a lot between pharmacies, and the research spreadsheet went stale, with different pack sizes hard to compare.
-    solucao: an installable app (PWA) with login and a cloud database that compares price per pill, groups brand and generic, imports price lists with a review step and shows a dashboard with who wins most often and the trend over time.
+    solucao: an installable app (PWA) tailored to your way, where each collection has a product type (medicines, construction, pets, household or custom) and the whole app adapts its texts, fields and units. It compares price per unit, groups equivalents, imports lists with a review step and shows a dashboard with who wins most often and the trend over time.
     resultado: in the real survey of 5 stores, picking the right store saved 31% to 69% per pill depending on the medicine, and 100% of active prices were updated within 30 days.
     nota: The demo uses fictitious products, stores and prices.
 
